@@ -44,7 +44,7 @@ The project compares three **supervised learning** classifiers, and includes an 
     ```
 
 ### Analysis
-The core analysis is contained in `Congress-Trading-Patterns.ipynb`.
+The core analysis is contained in `Congressional-Trading-Patterns.ipynb`.
 1. Open the file and run all cells
 
 ## Future Considerations
