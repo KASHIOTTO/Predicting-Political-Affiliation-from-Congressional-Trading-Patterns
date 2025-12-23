@@ -34,22 +34,19 @@ The project compares three **supervised learning** classifiers, and includes an 
 
 ### Prerequisites
 * Python 3.8+
-* Jupyter Notebook
+* Excel
 
 ### Setup
-1.  Clone the repository:
-    ```bash
-    git clone [https://github.com/yourusername/capitol-gains.git](https://github.com/yourusername/capitol-gains.git)
-    ```
+1.  Clone the repository
 2.  Install dependencies:
     ```bash
     pip install pandas numpy scikit-learn matplotlib json re seaborn plotly
     ```
 
-### Running the Analysis
-The core analysis is contained in `Con.ipynb` (or your filename).
-1.  Launch Jupyter: `jupyter notebook`
-2.  Open the notebook and run all cells.
-    * *Note:* The DBSCAN section includes a safety sampler (`MAX_SAMPLES=10000`) to prevent crashing on large datasets.
+### Analysis
+The core analysis is contained in `Congress-Trading-Patterns.ipynb`.
+1. Open the file and run all cells
 
-## 📂 Project Structure
+## Future Considerations
+* **Hybrid Modeling:** Using the Cluster ID from DBSCAN as a feature in the Logistic Regression + other methods for boosting the accuracies above 80%
+* **Performance Tracking:** Calculating the actual ROI (as opposed to just frequency and volume of trades) of these portfolios to see if one party (or individual representative) consistently outperforms the market
