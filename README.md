@@ -15,21 +15,22 @@ The project compares three **supervised learning** classifiers, and includes an 
 * **Unsupervised Discovery:** Used **DBSCAN** to find clusters in trading data without knowledge of the party labels.
 * **Supervised Prediction:** Trained Logistic Regression, Random Forest, and Gradient Boosting models to predict party affiliation.
 
-## 📊 Summary of Results
+## Summary of Results
 
-| Model | Type | Accuracy | F1 Score | Notes |
-| :--- | :--- | :--- | :--- | :--- |
-| **Logistic Regression** | Supervised | **68.3%** | **0.603** | Best overall performance. |
-| **Gradient Boosting** | Supervised | 68.2% | 0.579 | Strong predictive power, runner-up. |
-| **DBSCAN** | Unsupervised | 60.0% | 0.577 | high F1 score relative to RF. |
-| **Random Forest** | Supervised | 65.3% | 0.575 | Lowest performance among classifiers. |
+| Model | Type | Accuracy | F1 Score | ROC-AUC | Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Logistic Regression** | Supervised | **68.3%** | **0.603** | **0.728** | Best overall performance. |
+| **Gradient Boosting** | Supervised | 68.2% | 0.579 | 0.724 | Strong predictive power, runner-up. |
+| **DBSCAN** | Unsupervised | 60.0% | 0.577 | N/A | high F1 score relative to RF. |
+| **Random Forest** | Supervised | 65.3% | 0.575 | 0.683 | Lowest performance among classifiers. |
 
-### 💡 Insights
-* **Trading is Partisan (mostly):** Achieving ~68% accuracy suggests there are distinct "Democrat" and "Republican" trading patterns, likely driven by sector preferences (e.g., Energy vs. Tech) or trade timing.
-* **The "Unsupervised" Surprise:** DBSCAN achieved a competitive F1 score (0.577) without ever seeing the party labels. This proves that the data naturally separates into distinct behavioral groups that correlate with political ideology.
-* **The Overlap:** 60-68% accuracy is far from perfect. A significant portion of Congress trades in a "bipartisan" manner (standard blue-chip stocks), making them indistinguishable by financial data alone.
+### Insights
+* **Trading is Partisan (somewhat):** Achieving ~68% accuracy suggests "Democrat" and "Republican" trading patterns are discernable, largely driven by sector preference (tech vs energy), date/time disclosed, and chamber (Senate vs House)
+* **Surprising Unsupervised Performance:** DBSCAN achieved a competitive F1 score (0.577). This proves that the data naturally separates into distinct behavioral groups that correlate with political ideology
+* **Linearity of the Data:** The success of the Logistic Regression model suggests that the data is highly linear with respect to the selected features. Logistic Regression produced an impressive ROC-AUC score of 0.728, the highest of all the classifier methods used
+* **The Overlap:** 60-68% accuracy is not as high as we'd hope. The majority of congress (minus a select few representatives) trades in a "bipartisan" fashion (standard blue-chip stocks) with marginal differences from the average investor, making their affiliation indistinguishable solely using financial data. 
 
-## 🛠️ Installation & Usage
+## Usage
 
 ### Prerequisites
 * Python 3.8+
@@ -42,7 +43,7 @@ The project compares three **supervised learning** classifiers, and includes an 
     ```
 2.  Install dependencies:
     ```bash
-    pip install pandas numpy scikit-learn yfinance matplotlib
+    pip install pandas numpy scikit-learn matplotlib json re seaborn plotly
     ```
 
 ### Running the Analysis
