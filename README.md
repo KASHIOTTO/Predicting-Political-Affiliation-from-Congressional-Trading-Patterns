@@ -4,10 +4,10 @@
 ![Scikit-Learn](https://img.shields.io/badge/Library-Scikit--Learn-orange)
 ![Pandas](https://img.shields.io/badge/Library-Pandas-150458)
 
-## 📄 Overview
-This project applies machine learning techniques to financial disclosure data from the U.S. Congress. The goal is to determine if **financial trading behavior** (e.g., sector choices, transaction amounts, stock selection) contains enough signal to predict a representative's **political party affiliation** (Democrat vs. Republican).
+## Overview
+In this project we apply ML methods to financial disclosures from both U.S. Chambers of Congress (House & Senate). The goal is to illuminate differences in **financial trading behavior** (e.g. sector choice, stock selection, transaction amounts/types, trading volume, etc.) which contain enough signal to forecast a representative's **party alignment** (Democrat vs Republican).
 
-By comparing **Supervised Learning** classifiers against **Unsupervised Clustering** (DBSCAN), this analysis explores the structural differences—and similarities—in how opposing political parties manage their portfolios.
+The project compares three **supervised learning** classifiers, and includes an additional **unsupervised clustering** method (DBSCAN). The resulting analysis will explore any structural comparisons in the portfolios of opposing parties.
 
 ## 🎯 Objectives
 * **Data Cleaning:** Normalize ticker symbols (e.g., FB -> META) and resolve missing Sector data using the `yfinance` API.
@@ -20,8 +20,8 @@ By comparing **Supervised Learning** classifiers against **Unsupervised Clusteri
 | Model | Type | Accuracy | F1 Score | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | **Logistic Regression** | Supervised | **68.3%** | **0.603** | Best overall performance. |
-| **Gradient Boosting** | Supervised | 68.2% | 0.579 | Strong predictive power, close runner-up. |
-| **DBSCAN** | Unsupervised | 60.0% | 0.577 | Surprisingly effective; high F1 score relative to RF. |
+| **Gradient Boosting** | Supervised | 68.2% | 0.579 | Strong predictive power, runner-up. |
+| **DBSCAN** | Unsupervised | 60.0% | 0.577 | high F1 score relative to RF. |
 | **Random Forest** | Supervised | 65.3% | 0.575 | Lowest performance among classifiers. |
 
 ### 💡 Insights
