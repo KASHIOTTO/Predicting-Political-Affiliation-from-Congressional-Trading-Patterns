@@ -9,11 +9,11 @@ In this project we apply ML methods to financial disclosures from both U.S. Cham
 
 The project compares three **supervised learning** classifiers, and includes an additional **unsupervised clustering** method (DBSCAN). The resulting analysis will explore any structural comparisons in the portfolios of opposing parties.
 
-## 🎯 Objectives
-* **Data Cleaning:** Normalize ticker symbols (e.g., FB -> META) and resolve missing Sector data using the `yfinance` API.
-* **Feature Engineering:** Log-transform transaction amounts and One-Hot Encode categorical variables (Transaction Type, Sector).
-* **Unsupervised Discovery:** Use **DBSCAN** to find natural clusters in trading behavior without knowing the party labels.
-* **Supervised Prediction:** Train Logistic Regression, Random Forest, and Gradient Boosting models to predict party affiliation.
+## Objectives
+* **Data Cleaning:** Normalized ticker symbols and resolved missing Sector data using the S&P 500.
+* **Feature Engineering:** Log-transformed transaction amounts and One-Hot Encoded categorical variables (Transaction Type, Sector).
+* **Unsupervised Discovery:** Used **DBSCAN** to find clusters in trading data without knowledge of the party labels.
+* **Supervised Prediction:** Trained Logistic Regression, Random Forest, and Gradient Boosting models to predict party affiliation.
 
 ## 📊 Summary of Results
 
